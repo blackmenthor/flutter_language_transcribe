@@ -34,6 +34,31 @@ dependencies:
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
+  
+  # Speech recognition and TTS
+  speech_to_text: ^6.6.0
+  flutter_tts: ^3.8.5
+  permission_handler: ^11.1.0
+  
+  # HTTP and API integration
+  http: ^1.1.0
+  googleapis_auth: ^1.4.1
+  
+  # Firebase and Google Cloud
+  firebase_core: ^2.24.2
+  cloud_firestore: ^4.13.6
+  firebase_auth: ^4.15.3
+  
+  # UI and state management
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  
+  # Audio handling
+  audioplayers: ^5.2.1
+  path_provider: ^2.1.1
+  
+  # Utilities
+  uuid: ^4.2.1
 
 dev_dependencies:
   flutter_test:
